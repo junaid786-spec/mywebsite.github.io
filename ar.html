@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gun Info Website</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f2f2f2;
+    }
+
+    header {
+        background: linear-gradient(135deg, #f39c12, #e67e22);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 40px;
+    }
+
+    nav {
+        background-color: #333;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    nav a:hover {
+        color: #f39c12;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 40px;
+    }
+
+    .gun-card {
+        background-color: white;
+        padding: 20px;
+        margin: 20px auto;
+        border-radius: 10px;
+        max-width: 400px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gun-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+    }
+
+    .gun-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .gun-card h3 {
+        color: #e67e22;
+        margin: 15px 0 10px 0;
+    }
+
+    .gun-card p {
+        margin: 5px 0;
+        color: #555;
+    }
+
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    @media screen and (max-width: 500px) {
+        .gun-card {
+            width: 90%;
+        }
+        nav a {
+            display: block;
+            margin: 10px 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Gun Info Website</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#guns">Guns</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+        This website provides educational information about different types of guns, their characteristics, and approximate price ranges.
+    </p>
+</section>
+
+<section id="guns">
+    <h2>Guns Information</h2>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1598908314399-8ff2f230b77f?auto=format&fit=crop&w=600&q=80" alt="Glock 17">
+        <h3>Glock 17</h3>
+        <p><strong>Type:</strong> Handgun</p>
+        <p><strong>Price Range:</strong> $500 - $600</p>
+        <p><strong>Characteristics:</strong> 9mm, 17-round magazine, lightweight, durable.</p>
+    </div>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1615941391896-9c1f68b88a8f?auto=format&fit=crop&w=600&q=80" alt="AK-47">
+        <h3>AK-47</h3>
+        <p><strong>Type:</strong> Assault Rifle</p>
+        <p><strong>Price Range:</strong> $700 - $1,200</p>
+        <p><strong>Characteristics:</strong> 7.62mm, 30-round magazine, reliable, easy to maintain.</p>
+    </div>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1612895408020-ec35f6c47d83?auto=format&fit=crop&w=600&q=80" alt="Remington 700">
+        <h3>Remington 700</h3>
+        <p><strong>Type:</strong> Sniper Rifle</p>
+        <p><strong>Price Range:</strong> $800 - $1,500</p>
+        <p><strong>Characteristics:</strong> Bolt-action, high accuracy, long-range shooting.</p>
+    </div>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1601030173947-94e7281cb69c?auto=format&fit=crop&w=600&q=80" alt="Beretta 92">
+        <h3>Beretta 92</h3>
+        <p><strong>Type:</strong> Handgun</p>
+        <p><strong>Price Range:</strong> $600 - $700</p>
+        <p><strong>Characteristics:</strong> 9mm, 15-round magazine, reliable, easy handling.</p>
+    </div>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1599414054481-8c31f25f2b1f?auto=format&fit=crop&w=600&q=80" alt="M16">
+        <h3>M16</h3>
+        <p><strong>Type:</strong> Assault Rifle</p>
+        <p><strong>Price Range:</strong> $800 - $1,400</p>
+        <p><strong>Characteristics:</strong> 5.56mm, 30-round magazine, accurate, military standard.</p>
+    </div>
+
+    <div class="gun-card">
+        <img src="https://images.unsplash.com/photo-1611914967818-15701a3a6f28?auto=format&fit=crop&w=600&q=80" alt="Smith & Wesson 686">
+        <h3>Smith & Wesson 686</h3>
+        <p><strong>Type:</strong> Revolver</p>
+        <p><strong>Price Range:</strong> $700 - $900</p>
+        <p><strong>Characteristics:</strong> .357 Magnum, 6-round cylinder, durable, precise.</p>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+        This website is created for educational purposes. It provides basic information about guns including type, characteristics, and price range.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+        For queries or feedback, please contact your instructor or teacher.
+    </p>
+</section>
+
+<footer>
+    &copy; 2025 Gun Info Website. All rights reserved.
+</footer>
+
+</body>
+</html>
